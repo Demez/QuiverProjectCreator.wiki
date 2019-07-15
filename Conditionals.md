@@ -30,7 +30,7 @@ Key Value [100]
 
 ### Comparing Conditionals
 
-Conditionals can be compared in many ways
+Conditionals can be compared in many ways, and you can use as many as you want
 
 Or Check:
 ```[$FOO || $BAR]```
