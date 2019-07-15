@@ -17,6 +17,9 @@ The Macro can only be used in the value list or as a conditional if the value is
 
 These Macros are defined based on your OS
 
+All platforms:
+* `$QUOTE` = `"`
+
 Windows:
 * `$_DLL_EXT` = `.dll`
 * `$_STATICLIB_EXT` = `.lib`
