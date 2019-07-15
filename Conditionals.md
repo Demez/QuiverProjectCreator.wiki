@@ -47,3 +47,21 @@ You can also compare the values of conditionals with these operators:
 ```
 >=  >  =  <  <=
 ```
+
+### Built-in Conditionals
+
+There are base conditionals setup with each project, all of them set to 1 depending on the OS
+
+Windows Only:
+* `$WINDOWS` Both 32-bit and 64-bit
+* `$WIN32` Only 32-bit
+* `$WIN64` Only 64-bit
+
+Linux Only:
+* `$POSIX` Both 32-bit and 64-bit
+* `$LINUXALL`
+* `$POSIX32` Only 32-bit
+* `$POSIX64` Only 64-bit
+
+
+
