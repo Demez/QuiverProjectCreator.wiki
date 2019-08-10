@@ -1,2 +1,2 @@
-# Py-Quiver Project Creator
+# Quiver Project Creator
 
