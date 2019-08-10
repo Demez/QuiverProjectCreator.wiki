@@ -11,21 +11,11 @@ The default.vgc file is checked each time PyQPC is run, which must be in the sam
 These are conditionals you can enable on the command line with `/name`
 
 ```
-$CommandLineConditionals
+cmd_conditionals
 {
     FOO
     BAR
 }
-```
-
-***
-
-### Definitions
-
-This sets the path for the Definitions file, which define the options used in the $Configuration block in project scripts.
-
-```
-$Definitions "path/to/definitions/file.def"
 ```
 
 ***
@@ -36,10 +26,10 @@ Project Blocks define paths to project scripts, and you can have multiple paths 
 
 Creating a block:
 ```
-$Project "Project Name"
+project "Project Name"
 {
-    "path/to/one/project_script.vpc"
-    "path/to/other/project_script.vpc"   [$WINDOWS]
+    "path/to/one/project_script.qpc"
+    "path/to/other/project_script.qpc"   [$WINDOWS]
 }
 ```
 
@@ -51,7 +41,7 @@ Project Group Blocks define a groups of projects you may want to use
 
 Creating a block:
 ```
-$Group "Group Name"
+group "Group Name"
 {
     "Project Name"
     "Foo"
@@ -63,14 +53,14 @@ You can also add multiple names onto a project group block to be used in any gro
 
 So this:
 ```
-$Group "GroupOne"
+group "GroupOne"
 {
     "Project Name"
     "Foo"
     "Bar"
 }
 
-$Group "GroupOne" "GroupTwo"
+group "GroupOne" "GroupTwo"
 {
     "SomeOtherProject"
     "YetAnotherProject"
@@ -80,7 +70,7 @@ $Group "GroupOne" "GroupTwo"
 
 Would result in all projects from GroupTwo to join into GroupOne, like this:
 ```
-$Group "GroupOne"
+group "GroupOne"
 {
     "Project Name"
     "Foo"
@@ -90,10 +80,27 @@ $Group "GroupOne"
     "Baz"
 }
 
-$Group "GroupTwo"
+group "GroupTwo"
 {
     "SomeOtherProject"
     "YetAnotherProject"
     "Baz"
+}
+```
+
+You can also add projects into folders in groups for ides/editors, useful for big projects
+```
+group "GroupOne"
+{
+    "Project Name"
+    "Foo"
+    "Bar"
+
+    folder "Example"
+    {
+        "SomeOtherProject"
+        "YetAnotherProject"
+        "Baz"
+    }
 }
 ```
