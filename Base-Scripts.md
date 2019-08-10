@@ -20,6 +20,26 @@ cmd_conditionals
 
 ***
 
+### Configurations:
+
+These are configurations that will be defined as a macro set to 1 when parsing the project
+
+```
+configurations
+{
+    Debug
+    Release
+}
+```
+
+example use:
+```
+macro "CONFIG" "Debug" [$DEBUG]
+macro "CONFIG" "Release" [$RELEASE]
+```
+
+***
+
 ### Projects
 
 Project Blocks define paths to project scripts, and you can have multiple paths in one block, usually with conditionals
