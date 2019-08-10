@@ -9,7 +9,7 @@ Using the Macro:
 ```
 Key $NAME $OTHER_MACRO
 ```
-The Macro can only be used in the value list or as a conditional if the value is a number
+The Macro can only be used in the block's values or in a condition
 
 ***
 
