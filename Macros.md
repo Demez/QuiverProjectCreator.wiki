@@ -2,7 +2,7 @@ Macros are used to store a value for use later, and can be changed at any time
 
 Creating a Macro:
 ```
-$Macro Name Value
+macro Name Value
 ```
 
 Using the Macro:
@@ -18,26 +18,30 @@ The Macro can only be used in the value list or as a conditional if the value is
 These Macros are defined based on your OS
 
 All platforms:
-* `$QUOTE` = `"`
+* `$ROOTDIR` = Current Directory of the Python Script
 
 Windows:
-* `$_DLL_EXT` = `.dll`
+* `$WINDOWS` = `1`    Both 32-bit and 64-bit
+* `$WIN32` = `1`      Only 32-bit
+* `$WIN64` = `1`      Only 64-bit
+* `$_BIN_EXT` = `.dll`
 * `$_STATICLIB_EXT` = `.lib`
 * `$_IMPLIB_EXT` = `.lib`
-* `$_EXE_EXT` = `.exe`
-* `$PLATFORM` = `win32` or `win64` if /win64 is used
+* `$_APP_EXT` = `.exe`
 
 Linux:
-* `$POSIX` = `1`
-* `$_POSIX` = `1`
-* `$_DLL_EXT` = `.so`
-* `$_EXTERNAL_DLL_EXT` = `.so`
+* `$POSIX` = `1` Both 32-bit and 64-bit
+* `$POSIX32` = `1` Only 32-bit
+* `$POSIX64` = `1` Only 64-bit
+* `$LINUX` = `1` Both 32-bit and 64-bit
+* `$LINUX32` = `1` Only 32-bit
+* `$LINUX64` = `1` Only 64-bit
+* `$_APP_EXT` = `.so`
 * `$_STATICLIB_EXT` = `.a`
-* `$_EXTERNAL_STATICLIB_EXT` = `.a`
 * `$_IMPLIB_EXT` = `.so`
-* `$_EXTERNAL_IMPLIB_EXT` = `.so`
-* `$_IMPLIB_PREFIX` = `lib`
-* `$_IMPLIB_DLL_PREFIX` = `lib`
-* `$_EXE_EXT` = ` `
-* `$_SYM_EXT` = `.dbg`
-* `$PLATFORM` = `linux32` or `linux64` if /linux64 is used
+* `$_APP_EXT` = ` `
+
+MacOS:
+* `$POSIX` = `1`
+* `$MACOS` = `1` Mac is only 64-bit, so only one macro for it
+
