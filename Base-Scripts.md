@@ -6,20 +6,6 @@ The default.vgc file is checked each time PyQPC is run, which must be in the sam
 
 ***
 
-### Command Line Conditionals:
-
-These are conditionals you can enable on the command line with `/name`
-
-```
-cmd_conditionals
-{
-    FOO
-    BAR
-}
-```
-
-***
-
 ### Configurations:
 
 These are configurations that will be defined as a macro set to 1 when parsing the project
