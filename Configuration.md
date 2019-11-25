@@ -84,6 +84,8 @@ You can have as many items in a single line if you want, usually for items that 
 
 ***
 
+# Build Events #
+
 These next 3 are not in any groups, just list options directly in the configuration block
 
 Example:
