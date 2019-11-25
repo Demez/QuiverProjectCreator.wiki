@@ -15,6 +15,8 @@ files
 ```
 Folders are only used in IDE's for organization, you can have as many sub folders as you want.
 
+To remove a file, use `-` before it, like this: `- "foo.cpp"`
+
 ***
 
 You can have as many files in a single line as you want.
