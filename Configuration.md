@@ -42,6 +42,14 @@ You can have as many items in a single line if you want, usually for items that 
     1. `cpp`
     2. `c`
 
+* `toolset_version` - set the compiler to use (not used on makefiles atm, and incomplete)
+    1. `msvc-v142`
+    2. `msvc-v141`
+    3. `msvc-v140`
+    4. `msvc-v120`
+    5. `msvc-v110`
+    6. `msvc-v100`
+
 ### Lists ###
 * `include_directories` - self-explanatory
 * `library_directories` - self-explanatory
