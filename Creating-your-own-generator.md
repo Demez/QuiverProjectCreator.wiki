@@ -1,6 +1,6 @@
 To make a generator for qpc, all you need to do is make a single python script and place it in "project_generators/" in qpc's folder
 
-In that scripts, add these lines (Stuff:
+In that scripts, add these lines:
 ```py
 from qpc_args import args  # so you can access the arguments if needed
 from qpc_base import BaseProjectGenerator, Platform, PLATFORM_DICT
