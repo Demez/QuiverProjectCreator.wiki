@@ -4,9 +4,7 @@ Any macro defined here will be included in every project
 
 The default basefile is set to "_qpc_scripts/_default.qpc_base" and is checked each time QPC is run
 
-***
-
-### Configurations:
+## Configurations:
 
 These are configurations that will be defined as a macro set to 1 when parsing the project
 
@@ -24,9 +22,7 @@ macro "CONFIG" "Debug" [$DEBUG]
 macro "CONFIG" "Release" [$RELEASE]
 ```
 
-***
-
-### Projects
+## Projects
 
 Project Blocks define paths to project scripts, and you can have multiple paths in one block, usually with conditionals
 
@@ -44,9 +40,7 @@ project "Project Name"
 }
 ```
 
-***
-
-### Project Groups
+## Project Groups
 
 Project Group Blocks define a groups of projects you may want to use
 
