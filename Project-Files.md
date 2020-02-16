@@ -43,28 +43,15 @@ files
 {
 	"foo.cpp"
 	{
-		configuration
-		{
-			compiler
-			{
-				precompiled_header "create"
-				precompiled_header_file "foo.h"
-				precompiled_header_out_file "foo.pch"
-			}
-		}
+		precompiled_header "create"
+		precompiled_header_file "foo.h"
+		precompiled_header_out_file "foo.pch"
 	}
 	
 	"bar.cpp"
 	{
-		configuration
-		{
-			compiler
-			{
-				precompiled_header "use"
-				precompiled_header_file "foo.h"
-			}
-		}
+		precompiled_header "use"
+		precompiled_header_file "foo.h"
 	}
 }
 ```
-(I don't like this that much, might remove the need to write configration and compiler.)
