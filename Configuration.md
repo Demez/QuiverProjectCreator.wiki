@@ -42,13 +42,19 @@ You can have as many items in a single line if you want, usually for items that 
     1. `cpp`
     2. `c`
 
-* `toolset_version` - set the compiler to use (not used on makefiles atm, and incomplete)
-    1. `msvc-v142`
-    2. `msvc-v141`
-    3. `msvc-v140`
-    4. `msvc-v120`
-    5. `msvc-v110`
-    6. `msvc-v100`
+* `compiler` - set the compiler to use (not used on makefiles atm, and incomplete)
+    1. `msvc_v142`
+    2. `msvc_v141`
+    3. `msvc_v140`
+    4. `msvc_v120`
+    5. `msvc_v110`
+    6. `msvc_v100`
+    7. `clang_9`
+    8. `clang_8`
+    9. `gcc_9`
+    10. `gcc_8`
+    11. `gcc_7`
+    12. `gcc_6`
 
 ### Lists ###
 * `include_directories` - self-explanatory
@@ -56,7 +62,7 @@ You can have as many items in a single line if you want, usually for items that 
 * `options` - command line options
 
 ***
-# Compiler # 
+# Compiler
 
 ### General Options ###
 * `precompiled_header_file` - path to the precompiled header file
