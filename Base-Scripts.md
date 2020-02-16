@@ -1,8 +1,8 @@
-Base scripts define all the Command Line Conditionals, Definitions, Projects, and Project Groups available to use
+Base scripts define all the base macros, configurations, projects, and project groups
 
-Along with any Macros or Conditionals that will be included in every Project
+Any macro defined here will be included in every project
 
-The default.vgc file is checked each time PyQPC is run, which must be in the same location
+The default basefile is set to "_qpc_scripts/_default.qpc_base" and is checked each time QPC is run
 
 ***
 
@@ -30,12 +30,17 @@ macro "CONFIG" "Release" [$RELEASE]
 
 Project Blocks define paths to project scripts, and you can have multiple paths in one block, usually with conditionals
 
-Creating a block:
+They can be in one line like this:
+```
+project "Project Name" "path/to/one/project_script.qpc"
+```
+
+Or like this for multiple scripts, usually with a macro to pick one:
 ```
 project "Project Name"
 {
-    "path/to/one/project_script.qpc"
-    "path/to/other/project_script.qpc"   [$WINDOWS]
+    "path/to/one/foobar.qpc"     [$FOOBAR]
+    "path/to/other/barfoo.qpc"   [$BARFOO]
 }
 ```
 
@@ -110,3 +115,4 @@ group "GroupOne"
     }
 }
 ```
+Folders will be merged with merging groups
