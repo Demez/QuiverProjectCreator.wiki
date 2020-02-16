@@ -11,4 +11,5 @@ Project Scripts
   * [Files](https://github.com/quiverteam/QuiverProjectCreator/wiki/Project-Files)
 
 Generators:
+  * [Creating A Generator](https://github.com/quiverteam/QuiverProjectCreator/wiki/Creating-your-own-generator)
   * [Visual Studio](https://github.com/quiverteam/QuiverProjectCreator/wiki/Visual-Studio)
