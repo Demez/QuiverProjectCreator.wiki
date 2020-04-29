@@ -30,7 +30,7 @@ You can have as many items in a single line if you want, usually for items that 
 ### General Options ###
 * `out_name` - output name - name of the binaries made in the out_dir (output, debug file, etc)
 * `out_dir` - output directory - sets the output directory of the binary
-* `int_dir` - intermediate directory - directory where all the object files and other files made during compiling go
+* `build_dir` - build directory - directory where all the object files and other files made during compiling go
 
 ### Specific Value Options ###
 * `configuration_type` - sets the output directory of the binary
