@@ -43,18 +43,23 @@ You can have as many items in a single line if you want, usually for items that 
     2. `c`
 
 * `compiler` - set the compiler to use (not used on makefiles atm, and incomplete)
-    1. `msvc_v142`
-    2. `msvc_v141`
-    3. `msvc_v140`
-    4. `msvc_v120`
-    5. `msvc_v110`
-    6. `msvc_v100`
-    7. `clang_9`
-    8. `clang_8`
-    9. `gcc_9`
-    10. `gcc_8`
-    11. `gcc_7`
-    12. `gcc_6`
+    - `msvc_142`
+    - `msvc_141`
+    - `msvc_140`
+    - `msvc_120`
+    - `msvc_110`
+    - `msvc_100`
+    - `msvc_140_xp`
+    - `msvc_120_xp`
+    - `clang_9`
+    - `clang_8`
+    - `clang_cl`
+    - `gcc_9`
+    - `gcc_8`
+    - `gcc_7`
+    - `gcc_6`
+    - `gcc_5`
+    - `gcc_4`
 
 ### Lists ###
 * `include_directories` - self-explanatory
