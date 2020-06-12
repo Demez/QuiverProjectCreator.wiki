@@ -42,24 +42,12 @@ You can have as many items in a single line if you want, usually for items that 
     1. `cpp`
     2. `c`
 
-* `compiler` - set the compiler to use (not used on makefiles atm, and incomplete)
-    - `msvc_142`
-    - `msvc_141`
-    - `msvc_140`
-    - `msvc_120`
-    - `msvc_110`
-    - `msvc_100`
-    - `msvc_140_xp`
-    - `msvc_120_xp`
-    - `clang_9`
-    - `clang_8`
-    - `clang_cl`
-    - `gcc_9`
-    - `gcc_8`
-    - `gcc_7`
-    - `gcc_6`
-    - `gcc_5`
-    - `gcc_4`
+* `compiler` - set the compiler to use, any string can be used here, some generators use custom inputs for these options though.
+    - Compilers for Visual Studio:
+        - `msvc_142` to `msvc_100`
+        - `msvc_140_xp`
+        - `msvc_120_xp`
+        - `clang_cl`
 
 ### Lists ###
 * `include_directories` - self-explanatory
@@ -102,28 +90,6 @@ You can have as many items in a single line if you want, usually for items that 
 * `options` - command line options for linking
 
 ***
+Other Pages (will move all of the above to their own pages):
 
-# Build Events #
-
-These next 3 are not in any groups, just list options directly in the configuration block
-
-Example:
-```
-configuration
-{
-	pre_build
-	{
-		"echo foobar"
-	}
-}
-```
-
-These are all build events that use the command line for whatever os is running
-
-Each item in this list will have a line break split across it, so make sure to use quotes here
-
-***
-* `pre_build` - This is ran before building is started
-* `post_build` - This is ran after building is finished
-* `pre_link` - This is ran before linking is started
-
+[Build Events](https://github.com/quiverteam/QuiverProjectCreator/wiki/Build-Events)
