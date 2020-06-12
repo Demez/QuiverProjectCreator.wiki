@@ -8,6 +8,7 @@ Basics:
 Project Scripts
   * [Project Macros](https://github.com/quiverteam/QuiverProjectCreator/wiki/Project-Macros)
   * [Configuration](https://github.com/quiverteam/QuiverProjectCreator/wiki/Configuration)
+  * [Build Events](https://github.com/quiverteam/QuiverProjectCreator/wiki/Build-Events)
   * [Files](https://github.com/quiverteam/QuiverProjectCreator/wiki/Project-Files)
 
 Generators:
