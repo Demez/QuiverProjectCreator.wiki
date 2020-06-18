@@ -85,7 +85,7 @@ You can have as many items in a single line if you want, usually for items that 
     2. `false`
 
 ### Lists ###
-* `libraries` - extensions and directories are not needed if the directory is in include_libraries, but can be used
+* `libraries` - extensions and directories are not needed if the directory is in library_directories, but can be used
 * `ignore_libraries` - same as rules above, except these libraries are ignored
 * `options` - command line options for linking
 
