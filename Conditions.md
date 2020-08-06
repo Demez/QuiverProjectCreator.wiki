@@ -43,8 +43,6 @@ You can also compare the values of macros with these operators:
 >=  >  ==  !=  <  <=
 ```
 
-You can only compare two at a time though, so if you need to compare more than two values, group some values in parenthesis
-
 Using an exclamation mark checks if it's not true, if it's a positive number, it sets it to negative, etc.
 ```
 [!$MACRO]
