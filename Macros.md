@@ -18,7 +18,7 @@ The Macro can only be used in the block's values or in a condition
 These Macros are defined based on your OS
 
 All platforms:
-* `$ROOTDIR` = Current Directory of the Python Script
+* `$ROOT_DIR` = Current Directory of the Python Script
 
 Windows:
 * `$WINDOWS` = `1`    Both 32-bit and 64-bit
