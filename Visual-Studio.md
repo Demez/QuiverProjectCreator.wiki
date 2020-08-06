@@ -1,3 +1,16 @@
+## Vcxproj Values in Project Configuration, except some self-explanatory ones for now
+
+```
+config.general.out_name					General/Target Name
+config.general.out_dir                                  General/Output Directory
+config.general.build_dir                                General/Intermediate Directory
+
+config.general.configuration_type                       General/Configuration Type
+config.general.compiler                                 General/Platform Toolset
+config.general.language                                 General/C++ Language Standard
+```
+
+***
 To set CharacterSet, define _MBCS for MultiByte, or _UNICODE for Unicode
 
 To set options, look at this page, options that are converted to visual studio will be listed here
