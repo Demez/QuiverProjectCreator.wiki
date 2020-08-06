@@ -1,4 +1,4 @@
-### Vcxproj Values in Project Configuration, except some self-explanatory ones for now
+### Vcxproj Values in Project Configuration
 
 ```
 config.general.out_name					General/Target Name
