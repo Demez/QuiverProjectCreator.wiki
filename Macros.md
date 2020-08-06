@@ -44,8 +44,8 @@ MacOS:
 
 These are macros that are defined per project or per file
 
-* `ROOT_DIR` = Path to the root directory, relative to the project script directory
-* `ROOT_DIR_ABS` = Absolute path to the root directory
+* `ROOT_DIR` - Path to the root directory, relative to the project script directory
+* `ROOT_DIR_ABS` - Absolute path to the root directory
 * `PROJECT_NAME` - This macro sets the Project name in the console output, and in the IDE you're using, defaults to below
 * `PROJECT_FILENAME` - Name of the root project script, not affected by includes
 * `PROJECT_DIR` - Relative path to the root project script directory, not affected by includes
